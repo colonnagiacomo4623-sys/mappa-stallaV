@@ -1,0 +1,8 @@
+{
+  "rules": {
+    "sharedMap": {
+      ".read": true,
+      ".write": "auth != null"
+    }
+  }
+}
